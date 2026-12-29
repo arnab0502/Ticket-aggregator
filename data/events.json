@@ -176,22 +176,6 @@
     "multi_source": false
   },
   {
-    "title": "H.O.T. G.I.R.L.S.",
-    "city": "Bangalore",
-    "category": "Comedy",
-    "source": "AllEvents",
-    "url": "https://allevents.in/bangalore/hot-girls/3900031041200316",
-    "date": "2026-12-29",
-    "venue": "Ranga Shankara: Bengaluru",
-    "price_min": null,
-    "price_max": null,
-    "currency": "INR",
-    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy8xM2ZmYTJmMC1mYjk3LTExZjEtYmFhYi05YmUyZGVhNDZlYzItcmltZy13MTIwMC1oNjAwLWRjZDhmODU4LWdtaXIuanBnP3Y9MTc5NzY3NjE3MQ.avif",
-    "extra": {},
-    "group_id": 11,
-    "multi_source": false
-  },
-  {
     "title": "Samay Raina Live",
     "city": "Bangalore",
     "category": "Comedy",
@@ -204,7 +188,7 @@
     "currency": "INR",
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy8xZmVkYzNmMC1lZGI3LTExZjEtOTdmYy00Nzc2NWZlNGMxNWItcmltZy13MTIwMC1oNjc1LWRjMTgxODE4LWdtaXIuanBnP3Y9MTc5NjE1MDYxOQ.avif",
     "extra": {},
-    "group_id": 12,
+    "group_id": 11,
     "multi_source": false
   },
   {
@@ -220,7 +204,7 @@
     "currency": "INR",
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy8zYWU3MTgwMC1mNzk0LTExZjEtODE3Zi04NzhkMmQzZTY4YTgtcmltZy13MTIwMC1oNjAwLWRjMTgxODE4LWdtaXIuanBnP3Y9MTc5NzIzNTE0OQ.avif",
     "extra": {},
-    "group_id": 13,
+    "group_id": 12,
     "multi_source": false
   },
   {
@@ -235,6 +219,22 @@
     "price_max": null,
     "currency": "INR",
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy81MDZkM2Q3MC1kYjAyLTExZjEtYjBhZC01ZjAzOGVhYTlmMWMtcmltZy13MTIwMC1oNjAwLWRjMDgwODA4LWdtaXIuanBnP3Y9MTc5NDA5Mzg1OQ.avif",
+    "extra": {},
+    "group_id": 13,
+    "multi_source": false
+  },
+  {
+    "title": "A Fair Affair",
+    "city": "Bangalore",
+    "category": "Comedy",
+    "source": "AllEvents",
+    "url": "https://allevents.in/bangalore/a-fair-affair/3900031264152415",
+    "date": "2027-01-09",
+    "venue": "Jagriti Theatre: Whitefield, Bengaluru",
+    "price_min": null,
+    "price_max": null,
+    "currency": "INR",
+    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy8yMzk2MzIxMC1mYTY2LTExZjEtYjY5ZC1iM2U4ZTE0MzBmMjYtcmltZy13MTIwMC1oNjAwLWRjZjhiODA4LWdtaXIuanBnP3Y9MTc5NzU0NTIwMQ.avif",
     "extra": {},
     "group_id": 14,
     "multi_source": false
@@ -260,7 +260,7 @@
     "city": "Bangalore",
     "category": "Kids",
     "source": "AllEvents",
-    "url": "https://allevents.in/bangalore/new-year-party-las-vegas-2027-tickets/80003671938701",
+    "url": "https://allevents.in/bangalore/new-year-party-las-vegas-2027/80003671938701",
     "date": "2026-12-31",
     "venue": "Taj Yeshwantpur, Bengaluru",
     "price_min": null,
@@ -288,6 +288,22 @@
     "multi_source": false
   },
   {
+    "title": "TAJ Odyssey 2027 - Bangalore's Biggest New Year Celebration",
+    "city": "Bangalore",
+    "category": "Kids",
+    "source": "AllEvents",
+    "url": "https://allevents.in/bangalore/taj-odyssey-2027-bangalores-biggest-new-year-celebration/4100031400742236",
+    "date": "2026-12-31",
+    "venue": "Taj Bangalore",
+    "price_min": null,
+    "price_max": null,
+    "currency": "INR",
+    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy9iNmIyNDNlMC0wMzgwLTExZjItOTEyMi1hMzc0NDM2ZDdjNGQtcmltZy13OTAwLWgxMjAwLWRjZjhmOGY4LWdtaXIucG5nP3Y9MTc5ODU0NjE3NQ.avif",
+    "extra": {},
+    "group_id": 18,
+    "multi_source": false
+  },
+  {
     "title": "NYE BASH 2027",
     "city": "Bangalore",
     "category": "Kids",
@@ -300,7 +316,7 @@
     "currency": "INR",
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy9mMzEwODY5MC1mZTNlLTExZjEtYmFhYi05YmUyZGVhNDZlYzItcmltZy13MTIwMC1oNjAwLWRjMDgwODA4LWdtaXIuanBnP3Y9MTc5Nzk2ODE3NA.avif",
     "extra": {},
-    "group_id": 18,
+    "group_id": 19,
     "multi_source": false
   },
   {
@@ -316,7 +332,7 @@
     "currency": "INR",
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy85YWQ0ZDk5MC1mOTcwLTExZjEtOTY0Ny0wZmE4N2ExZTU0ODQtcmltZy13MTIwMC1oNjAwLWRjMjgxODA4LWdtaXIuanBnP3Y9MTc5NzQzOTc0NQ.avif",
     "extra": {},
-    "group_id": 19,
+    "group_id": 20,
     "multi_source": false
   },
   {
@@ -332,7 +348,55 @@
     "currency": "INR",
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy8yM2VhMjM2MC1iMWI1LTExZjEtYTk4OC1kNzg1ZTRiN2JhYmYtcmltZy13MTIwMC1oNjc1LWRjZDhhODY4LWdtaXIuanBnP3Y9MTc4OTU1MjY5Nw.avif",
     "extra": {},
-    "group_id": 20,
+    "group_id": 21,
+    "multi_source": false
+  },
+  {
+    "title": "Las Vegas 2027",
+    "city": "Bangalore",
+    "category": "Kids",
+    "source": "AllEvents",
+    "url": "https://allevents.in/bangalore/las-vegas-2027/4100031400589251",
+    "date": "2026-12-31",
+    "venue": "Taj Yeshwantpur, Bengaluru",
+    "price_min": null,
+    "price_max": null,
+    "currency": "INR",
+    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy9hMWI4NTlkMC0wMzdmLTExZjItOTEyMi1hMzc0NDM2ZDdjNGQtcmltZy13MTIwMC1oMTYwMC1kYzE4MDgwOC1nbWlyLmpwZz92PTE3OTg1NDU3MTE.avif",
+    "extra": {},
+    "group_id": 16,
+    "multi_source": false
+  },
+  {
+    "title": "New Year Party Glory Resonant 2027",
+    "city": "Bangalore",
+    "category": "Kids",
+    "source": "AllEvents",
+    "url": "https://allevents.in/bangalore/new-year-party-glory-resonant-2027/4100031400644731",
+    "date": "2026-12-31",
+    "venue": "Courtyard by Marriott Bengaluru Hebbal Road",
+    "price_min": null,
+    "price_max": null,
+    "currency": "INR",
+    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy8wMTEzMGU3MC0wMzgwLTExZjItOTEyMi1hMzc0NDM2ZDdjNGQtcmltZy13OTE4LWgxMjI0LWRjMDgwODA4LWdtaXIuanBnP3Y9MTc5ODU0NTg3MQ.avif",
+    "extra": {},
+    "group_id": 22,
+    "multi_source": false
+  },
+  {
+    "title": "New Year Party",
+    "city": "Bangalore",
+    "category": "Kids",
+    "source": "AllEvents",
+    "url": "https://allevents.in/bangalore/new-year-party/4100031400648139",
+    "date": "2026-12-31",
+    "venue": "Marriott Executive Apartments Bengaluru UB City",
+    "price_min": null,
+    "price_max": null,
+    "currency": "INR",
+    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy8wNTlhNmI1MC0wMzgwLTExZjItOTEyMi1hMzc0NDM2ZDdjNGQtcmltZy13OTAwLWgxMjAwLWRjMDgwODA4LWdtaXIuanBnP3Y9MTc5ODU0NTg3OA.avif",
+    "extra": {},
+    "group_id": 16,
     "multi_source": false
   },
   {
@@ -348,7 +412,7 @@
     "currency": "INR",
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy85N2I3MTg2MC1mYTJjLTExZjEtYjY5ZC1iM2U4ZTE0MzBmMjYtcmltZy13MTIwMC1oNjAwLWRjMzgxODA4LWdtaXIuanBnP3Y9MTc5NzUyMDQ4NQ.avif",
     "extra": {},
-    "group_id": 21,
+    "group_id": 23,
     "multi_source": false
   },
   {
@@ -364,7 +428,7 @@
     "currency": "INR",
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy80YWNjMzJmMC1mYjVlLTExZjEtYmFhYi05YmUyZGVhNDZlYzItcmltZy13MTIwMC1oNjAwLWRjMTgwODA4LWdtaXIuanBnP3Y9MTc5NzY1MTc4Mg.avif",
     "extra": {},
-    "group_id": 22,
+    "group_id": 24,
     "multi_source": false
   },
   {
@@ -380,7 +444,7 @@
     "currency": "INR",
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy9lMDYzYzQwMC1mYmQwLTExZjEtYmFhYi05YmUyZGVhNDZlYzItcmltZy13MTIwMC1oNjAwLWRjMDg4OGY4LWdtaXIuanBnP3Y9MTc5NzcwMDk5Ng.avif",
     "extra": {},
-    "group_id": 23,
+    "group_id": 25,
     "multi_source": false
   },
   {
@@ -396,7 +460,7 @@
     "currency": "INR",
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy9iYTRkMjZiMC1mNmMzLTExZjEtODE3Zi04NzhkMmQzZTY4YTgtcmltZy13MTIwMC1oNjc1LWRjMDgwODA4LWdtaXIuanBnP3Y9MTc5NzE0NTU5Mw.avif",
     "extra": {},
-    "group_id": 24,
+    "group_id": 26,
     "multi_source": false
   },
   {
@@ -412,71 +476,7 @@
     "currency": "INR",
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy8zMDA2YzA4MC1mZTAwLTExZjEtYmFhYi05YmUyZGVhNDZlYzItcmltZy13MTIwMC1oNjAwLWRjMDgxODM4LWdtaXIuanBnP3Y9MTc5Nzk0MTIxOA.avif",
     "extra": {},
-    "group_id": 25,
-    "multi_source": false
-  },
-  {
-    "title": "Joynt Countdown 2027 – New Year's Eve",
-    "city": "Bangalore",
-    "category": "Kids",
-    "source": "AllEvents",
-    "url": "https://allevents.in/bangalore/joynt-countdown-2027-new-years-eve/200031386874228",
-    "date": "2026-12-31",
-    "venue": "Joyntcraftbar.kitchenblr",
-    "price_min": null,
-    "price_max": null,
-    "currency": "INR",
-    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy9lYjViNGYyY2UxNTY4YzMyYmU4ZGJiMzc4NGExMWY2ZmY2NjViNzBkNDJjZjY1MDNmY2IyNTExMzczOGVlNjcyLXJpbWctdzEyMDAtaDYyOC1kYzA4MDgwOC1nbWlyP3Y9MTc5ODQxMDMyOA.avif",
-    "extra": {},
-    "group_id": 25,
-    "multi_source": false
-  },
-  {
-    "title": "An Evening Cloaked in Emerald at The Aviary",
-    "city": "Bangalore",
-    "category": "Kids",
-    "source": "AllEvents",
-    "url": "https://allevents.in/bangalore/an-evening-cloaked-in-emerald-at-the-aviary/4100031365881846",
-    "date": "2026-12-31",
-    "venue": "The Aviary - Jw Marriott Prestige Golfshire Resort And Spa",
-    "price_min": null,
-    "price_max": null,
-    "currency": "INR",
-    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy9iZTQyYzUwMC1mZjQxLTExZjEtOTA2Mi00M2E3YzMwNjcyYTEtcmltZy13MTIwMC1oNjc1LWRjMDgwODA4LWdtaXIuanBnP3Y9MTc5ODA3OTMyNQ.avif",
-    "extra": {},
-    "group_id": 26,
-    "multi_source": false
-  },
-  {
-    "title": "An Asian Send-Off To The Year",
-    "city": "Bangalore",
-    "category": "Kids",
-    "source": "AllEvents",
-    "url": "https://allevents.in/bangalore/an-asian-send-off-to-the-year/4100031313518403",
-    "date": "2026-12-31",
-    "venue": "East- JW Marriott Prestige Golfshire Resort &amp; Spa",
-    "price_min": null,
-    "price_max": null,
-    "currency": "INR",
-    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy81ZWY4NmIxMC1mYTEyLTExZjEtYjY5ZC1iM2U4ZTE0MzBmMjYtcmltZy13MTIwMC1oNjc1LWRjNDgwODA4LWdtaXIuanBnP3Y9MTc5NzUwOTIyMw.avif",
-    "extra": {},
     "group_id": 27,
-    "multi_source": false
-  },
-  {
-    "title": "MERAVE NYE 2027 - 5 Star Luxury New Year Party",
-    "city": "Bangalore",
-    "category": "Kids",
-    "source": "AllEvents",
-    "url": "https://allevents.in/bangalore/merave-nye-2027-5-star-luxury-new-year-party/3900031245758922",
-    "date": "2026-12-31",
-    "venue": "Gokulam Grand Hotel and Spa: Bengaluru",
-    "price_min": null,
-    "price_max": null,
-    "currency": "INR",
-    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvOTMyYmIzNDAtZjhjMC0xMWYxLTk2NDctMGZhODdhMWU1NDg0LXJpbWctdzEyMDAtaDYwMC1kYzA4MTgzOC1nbWlyLmpwZz92PTE3OTczNjQxNDE.avif",
-    "extra": {},
-    "group_id": 28,
     "multi_source": false
   },
   {
@@ -492,7 +492,7 @@
     "currency": "INR",
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4yLmFsbGV2ZW50cy5pbi90aHVtYnMvdGh1bWI2YjMwYjRiZGQ5Y2IxLmpwZw.avif",
     "extra": {},
-    "group_id": 29,
+    "group_id": 28,
     "multi_source": false
   },
   {
@@ -508,7 +508,7 @@
     "currency": "INR",
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4yLmFsbGV2ZW50cy5pbi90aHVtYnMvdGh1bWI2YjJiYmVkOTgwNzBlLmpwZw.avif",
     "extra": {},
-    "group_id": 30,
+    "group_id": 29,
     "multi_source": false
   },
   {
@@ -524,7 +524,7 @@
     "currency": "INR",
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4yLmFsbGV2ZW50cy5pbi90aHVtYnMvdGh1bWI2YjE5Nzc3ZTRkYzcxLmpwZw.avif",
     "extra": {},
-    "group_id": 31,
+    "group_id": 30,
     "multi_source": false
   },
   {
@@ -540,7 +540,7 @@
     "currency": "INR",
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy80NDI4NTY5MC1kYjEwLTExZjEtYjBhZC01ZjAzOGVhYTlmMWMtcmltZy13MTIwMC1oNjAwLWRjMDgwODA4LWdtaXIuanBnP3Y9MTc5NDA5OTgzOQ.avif",
     "extra": {},
-    "group_id": 32,
+    "group_id": 31,
     "multi_source": false
   },
   {
@@ -572,7 +572,7 @@
     "currency": "INR",
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy8xMTAwZmNkMC1mOGMxLTExZjEtOTY0Ny0wZmE4N2ExZTU0ODQtcmltZy13MTIwMC1oNjAwLWRjMDgwODA4LWdtaXIuanBnP3Y9MTc5NzM2NDM1Mg.avif",
     "extra": {},
-    "group_id": 33,
+    "group_id": 32,
     "multi_source": false
   },
   {
@@ -588,7 +588,7 @@
     "currency": "INR",
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4yLmFsbGV2ZW50cy5pbi90aHVtYnMvdGh1bWI2YjA2YWExYTNlNDM3LmpwZw.avif",
     "extra": {},
-    "group_id": 34,
+    "group_id": 33,
     "multi_source": false
   },
   {
@@ -604,7 +604,7 @@
     "currency": "INR",
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4yLmFsbGV2ZW50cy5pbi90aHVtYnMvdGh1bWI2YjJlNGI5MTExN2I1LmpwZw.avif",
     "extra": {},
-    "group_id": 35,
+    "group_id": 34,
     "multi_source": false
   },
   {
@@ -620,7 +620,7 @@
     "currency": "INR",
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy80YTk0OWVhMC1mZGMzLTExZjEtYmFhYi05YmUyZGVhNDZlYzItcmltZy13MTIwMC1oNjAwLWRjMTgwODE4LWdtaXIuanBnP3Y9MTc5NzkxNTA2Mw.avif",
     "extra": {},
-    "group_id": 36,
+    "group_id": 35,
     "multi_source": false
   },
   {
@@ -635,6 +635,22 @@
     "price_max": null,
     "currency": "INR",
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy8wODdiYTAzMC1mOWU2LTExZjEtYjY5ZC1iM2U4ZTE0MzBmMjYtcmltZy13MTIwMC1oNjAwLWRjMDgwODA4LWdtaXIuanBnP3Y9MTc5NzQ5MDE4MA.avif",
+    "extra": {},
+    "group_id": 36,
+    "multi_source": false
+  },
+  {
+    "title": "THE BIG COUNTDOWN NYE 2027",
+    "city": "Bangalore",
+    "category": "Nightlife",
+    "source": "AllEvents",
+    "url": "https://allevents.in/bangalore/the-big-countdown-nye-2027-tickets/80001979334093",
+    "date": "2026-12-31",
+    "venue": "The Leela Bhartiya City Bengaluru - Hotel Conventions Residences, Thanisandra Main Road, Thirumenahalli, Devin Paradise Enclave, Kannuru, Bengaluru, Karnataka, India",
+    "price_min": null,
+    "price_max": null,
+    "currency": "INR",
+    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4yLmFsbGV2ZW50cy5pbi90aHVtYnMvdGh1bWI2YjI4ZGU1MTgzNTZhLmpwZw.avif",
     "extra": {},
     "group_id": 37,
     "multi_source": false
@@ -960,17 +976,17 @@
     "multi_source": false
   },
   {
-    "title": "Jubilee Theatre Foundation's RETURN GIFT FOR SANTA",
+    "title": "Bhandardara Lakeside Camping New Year Party",
     "city": "Mumbai",
     "category": "Kids",
     "source": "AllEvents",
-    "url": "https://allevents.in/mumbai/jubilee-theatre-foundations-return-gift-for-santa/3900031274036842",
-    "date": "2026-12-29",
-    "venue": "Prithvi Theatre",
+    "url": "https://allevents.in/mumbai/bhandardara-lakeside-camping-new-year-party/3900031402646712",
+    "date": "2026-12-31",
+    "venue": "Sanjay Gandhi National Park: Mumbai",
     "price_min": null,
     "price_max": null,
     "currency": "INR",
-    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy9mZTg0MDIxMC1mNTdjLTExZjEtODE3Zi04NzhkMmQzZTY4YTgtcmltZy13MTIwMC1oNjAwLWRjZjhlOGQ4LWdtaXIuanBnP3Y9MTc5NzAwNTI2Mg.avif",
+    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy8yZmJkY2Q2MC0wM2EyLTExZjItOTEyMi1hMzc0NDM2ZDdjNGQtcmltZy13MTIwMC1oNjAwLWRjMjg1ODk4LWdtaXIuanBnP3Y9MTc5ODU2MDU1Mg.avif",
     "extra": {},
     "group_id": 58,
     "multi_source": false
@@ -1248,22 +1264,6 @@
     "multi_source": false
   },
   {
-    "title": "UNMUKT DELHI'S - SUNDAY OPEN MIC - Poetry Storytelling Spoken Word & Comedy",
-    "city": "Delhi NCR",
-    "category": "Comedy",
-    "source": "AllEvents",
-    "url": "https://allevents.in/new-delhi/unmukt-delhis-sunday-open-mic-poetry-storytelling-spoken-word-and-comedy-tickets/80002329713634",
-    "date": "2027-01-10",
-    "venue": "Unmukt Studio, near Palam Metro Road, Puran Nagar, Station, Palam, Delhi, India",
-    "price_min": null,
-    "price_max": null,
-    "currency": "INR",
-    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4yLmFsbGV2ZW50cy5pbi90aHVtYnMvdGh1bWI2YTQ4ODNlODI4YWI0LmpwZw.avif",
-    "extra": {},
-    "group_id": 76,
-    "multi_source": false
-  },
-  {
     "title": "Vikramjit Singh Live",
     "city": "Delhi NCR",
     "category": "Comedy",
@@ -1276,7 +1276,7 @@
     "currency": "INR",
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvMmU0MTkzOTAtZjU3ZS0xMWYxLTgxN2YtODc4ZDJkM2U2OGE4LXJpbWctdzEyMDAtaDYwMC1kYzA4MDgwOC1nbWlyLmpwZz92PTE3OTcwMDU3NzE.avif",
     "extra": {},
-    "group_id": 77,
+    "group_id": 76,
     "multi_source": false
   },
   {
@@ -1292,7 +1292,7 @@
     "currency": "INR",
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy9iNzczZmZhMC1mYWEwLTExZjEtOGU0Yy02MzgzYTJjMzE2NjktcmltZy13MTIwMC1oNjAwLWRjMjgwODA4LWdtaXIuanBnP3Y9MTc5NzU3MDM2MA.avif",
     "extra": {},
-    "group_id": 78,
+    "group_id": 77,
     "multi_source": false
   },
   {
@@ -1308,7 +1308,7 @@
     "currency": "INR",
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy8zZWU0OTYxMC1mYWEyLTExZjEtOGU0Yy02MzgzYTJjMzE2NjktcmltZy13MTIwMC1oNjAwLWRjOTgwODA4LWdtaXIuanBnP3Y9MTc5NzU3MTAxNw.avif",
     "extra": {},
-    "group_id": 79,
+    "group_id": 78,
     "multi_source": false
   },
   {
@@ -1324,7 +1324,7 @@
     "currency": "INR",
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy8zOWNjMGViMC1kOWQyLTExZjEtOGVkOC1hYjAzZDg5Yzg0YmMtcmltZy13MTIwMC1oNjAwLWRjMDgwODE4LWdtaXIuanBnP3Y9MTc5Mzk2MzIzNg.avif",
     "extra": {},
-    "group_id": 80,
+    "group_id": 79,
     "multi_source": false
   },
   {
@@ -1340,7 +1340,7 @@
     "currency": "INR",
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy8zYmNhZTczMC1lNTlmLTExZjEtYjhhMC02NWVmY2MwODlmOTgtcmltZy13MTIwMC1oNjc1LWRjMDgwODA4LWdtaXIuanBnP3Y9MTc5NTI2MDc0OQ.avif",
     "extra": {},
-    "group_id": 81,
+    "group_id": 80,
     "multi_source": false
   },
   {
@@ -1356,7 +1356,7 @@
     "currency": "INR",
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy9mZDZlM2RjMC1kYWNjLTExZjEtYjBhZC01ZjAzOGVhYTlmMWMtcmltZy13MTIwMC1oNjAwLWRjMjg4OGE4LWdtaXIuanBnP3Y9MTc5NDA3MDkzOA.avif",
     "extra": {},
-    "group_id": 82,
+    "group_id": 81,
     "multi_source": false
   },
   {
@@ -1372,7 +1372,7 @@
     "currency": "INR",
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy8yOTNiNTg1MC1mYjk1LTExZjEtYmFhYi05YmUyZGVhNDZlYzItcmltZy13MTIwMC1oNjAwLWRjZThlOGU4LWdtaXIuanBnP3Y9MTc5NzY3NTM0OA.avif",
     "extra": {},
-    "group_id": 83,
+    "group_id": 82,
     "multi_source": false
   },
   {
@@ -1387,6 +1387,22 @@
     "price_max": null,
     "currency": "INR",
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy9mZWU4M2MyMC1mYWEwLTExZjEtOGU0Yy02MzgzYTJjMzE2NjktcmltZy13MTIwMC1oNjAwLWRjMDgwODA4LWdtaXIuanBnP3Y9MTc5NzU3MDQ4MA.avif",
+    "extra": {},
+    "group_id": 83,
+    "multi_source": false
+  },
+  {
+    "title": "Akbar The Great Nahin Rahe",
+    "city": "Delhi NCR",
+    "category": "Comedy",
+    "source": "AllEvents",
+    "url": "https://allevents.in/new-delhi/akbar-the-great-nahin-rahe/3900031355042701",
+    "date": "2027-01-03",
+    "venue": "Alliance Francaise: Delhi",
+    "price_min": null,
+    "price_max": null,
+    "currency": "INR",
+    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy9lNjJiYmU2MC1mZTE5LTExZjEtYmFhYi05YmUyZGVhNDZlYzItcmltZy13MTIwMC1oNjAwLWRjMDgwODA4LWdtaXIuanBnP3Y9MTc5Nzk1MjI2MQ.avif",
     "extra": {},
     "group_id": 84,
     "multi_source": false
@@ -1536,38 +1552,6 @@
     "multi_source": false
   },
   {
-    "title": "The Wellness Carnival - Delhi",
-    "city": "Delhi NCR",
-    "category": "Kids",
-    "source": "AllEvents",
-    "url": "https://allevents.in/new-delhi/the-wellness-carnival-delhi/4100031402375052",
-    "date": "2027-02-21",
-    "venue": "Jawaharlal Nehru Stadium, Delhi",
-    "price_min": null,
-    "price_max": null,
-    "currency": "INR",
-    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy81MGJkNTkyMC0wMzlhLTExZjItOTEyMi1hMzc0NDM2ZDdjNGQtcmltZy13OTAwLWgxMjAwLWRjMTgxODE4LWdtaXIucG5nP3Y9MTc5ODU1NzE3MQ.avif",
-    "extra": {},
-    "group_id": 91,
-    "multi_source": false
-  },
-  {
-    "title": "TFLS AC MAADHURAYAM(M.3;2026) CULTURAL 30+ Guests | 40+ Stalls | 100+ Participants | 900+ Attendees",
-    "city": "Delhi NCR",
-    "category": "Kids",
-    "source": "AllEvents",
-    "url": "https://allevents.in/new-delhi/tfls-ac-maadhurayamm3;2026-cultural-30-guests-40-stalls-100-participants-900-attendees/200031230471332",
-    "date": "2027-02-06",
-    "venue": "Constitution Club Of India",
-    "price_min": null,
-    "price_max": null,
-    "currency": "INR",
-    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy81YTNjNjQ1YWVhNGQ2YjBiMjI0NWY3YzlkYTQ5ZjcyM2ZlMmQ4ODA1OTM0OTZjZDU3YWZhMWEwNDExMDk3OWJlLXJpbWctdzEwNTQtaDE0OTItZGNmOGU4ZDgtZ21pcj92PTE3OTg0NzcwMjg.avif",
-    "extra": {},
-    "group_id": 92,
-    "multi_source": false
-  },
-  {
     "title": "frosty fun Fiesta winter carnival",
     "city": "Delhi NCR",
     "category": "Kids",
@@ -1580,23 +1564,7 @@
     "currency": "INR",
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy9hZDc5YWM3ODk3ZGQ2ZDMxY2I3NTE1NzJkY2FjMWZjNmY3MzRhZjA1YjFkYzI4ZWM1MTlmZWU0NzkyOGM1MTY3LXJpbWctdzgwMS1oOTYwLWRjZjhmOGY4LWdtaXI_dj0xNzk4NDc3MTc1.avif",
     "extra": {},
-    "group_id": 93,
-    "multi_source": false
-  },
-  {
-    "title": "Maadhurayam - 3 (2027)",
-    "city": "Delhi NCR",
-    "category": "Kids",
-    "source": "AllEvents",
-    "url": "https://allevents.in/new-delhi/maadhurayam-3-2027/4100031402346455",
-    "date": "2027-02-06",
-    "venue": "Constitution Club of India",
-    "price_min": null,
-    "price_max": null,
-    "currency": "INR",
-    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy9jM2IwN2RmMC0wMzk5LTExZjItOTEyMi1hMzc0NDM2ZDdjNGQtcmltZy13OTAwLWgxMjAwLWRjZjhmOGY4LWdtaXIuanBnP3Y9MTc5ODU1NjkzNQ.avif",
-    "extra": {},
-    "group_id": 94,
+    "group_id": 91,
     "multi_source": false
   },
   {
@@ -1612,7 +1580,7 @@
     "currency": "INR",
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy9mNTU0ZjQwMC1kZDlmLTExZjEtYjVmMC1hZmI4N2UyOWM5ZDItcmltZy13MTIwMC1oOTU3LWRjZjhmOGY4LWdtaXIuanBnP3Y9MTc5NDM4MTQ1MQ.avif",
     "extra": {},
-    "group_id": 95,
+    "group_id": 92,
     "multi_source": false
   },
   {
@@ -1627,6 +1595,54 @@
     "price_max": null,
     "currency": "INR",
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy8xMzdlMTkyMDk2MjQxZjg0ZGExYjYwYWEzMjg2OGUzMTY1NGQ3YTJkNjY3Mjk4MDI0YWUyNmE2OTQwYWU0ZjVhLXJpbWctdzEyMDAtaDgwMC1kYzQ4MTgwOC1nbWlyP3Y9MTc5NTE0OTY0NA.avif",
+    "extra": {},
+    "group_id": 93,
+    "multi_source": false
+  },
+  {
+    "title": "Play School Admissions 2026 OPEN ( Dwarka Mor )",
+    "city": "Delhi NCR",
+    "category": "Kids",
+    "source": "AllEvents",
+    "url": "https://allevents.in/new-delhi/play-school-admissions-2026-open-dwarka-mor/200031339738207",
+    "date": "2027-01-04",
+    "venue": "393, Kakrola Housing Complex Nishat Park New Delhi 110078, Delhi, India 110078, Delhi",
+    "price_min": null,
+    "price_max": null,
+    "currency": "INR",
+    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvOGJiZWE2OGU3ZGQ5YWIzMzVlZDQwYWRhMDcyMGEzMjgyMDgwN2EyMjAxNDQ1MDg5OWIxZDg1NmI5OTRjYzIzMy1yaW1nLXc5NjAtaDcyMC1kY2U4ZThlOC1nbWlyP3Y9MTc5ODUyOTQyNA.avif",
+    "extra": {},
+    "group_id": 94,
+    "multi_source": false
+  },
+  {
+    "title": "Maadhurayam - 3 (2027)",
+    "city": "Delhi NCR",
+    "category": "Kids",
+    "source": "AllEvents",
+    "url": "https://allevents.in/new-delhi/maadhurayam-3-2027/4100031402346455",
+    "date": "2027-02-06",
+    "venue": "Constitution Club of India",
+    "price_min": null,
+    "price_max": null,
+    "currency": "INR",
+    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy9jM2IwN2RmMC0wMzk5LTExZjItOTEyMi1hMzc0NDM2ZDdjNGQtcmltZy13OTAwLWgxMjAwLWRjZjhmOGY4LWdtaXIuanBnP3Y9MTc5ODU1NjkzNQ.avif",
+    "extra": {},
+    "group_id": 95,
+    "multi_source": false
+  },
+  {
+    "title": "Rupali Tyagi Live",
+    "city": "Delhi NCR",
+    "category": "Kids",
+    "source": "AllEvents",
+    "url": "https://allevents.in/new-delhi/rupali-tyagi-live/3900030902996107",
+    "date": "2027-01-31",
+    "venue": "Comedy County: Noida",
+    "price_min": null,
+    "price_max": null,
+    "currency": "INR",
+    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy8xM2UzNTZmMC1kYTllLTExZjEtYjBhZC01ZjAzOGVhYTlmMWMtcmltZy13MTIwMC1oNjAwLWRjNTg1ODk4LWdtaXIuanBnP3Y9MTc5NDA1MDgyNA.avif",
     "extra": {},
     "group_id": 96,
     "multi_source": false
@@ -1658,7 +1674,7 @@
     "price_min": null,
     "price_max": null,
     "currency": "INR",
-    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy9jNGQ0NDMwMC1kYTUwLTExZjEtYjBhZC01ZjAzOGVhYTlmMWMtcmltZy13MTIwMC1oNjAwLWRjMDgwODA4LWdtaXIuanBnP3Y9MTc5NDAxNzYzMg.avif",
+    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy80MjczN2Y1MC0wMzRjLTExZjItOTEyMi1hMzc0NDM2ZDdjNGQtcmltZy13MTIwMC1oNjAwLWRjMDgwODA4LWdtaXIuanBnP3Y9MTc5ODUyMzY1Mg.avif",
     "extra": {},
     "group_id": 98,
     "multi_source": false
@@ -1680,6 +1696,22 @@
     "multi_source": false
   },
   {
+    "title": "The Prem Varma show",
+    "city": "Hyderabad",
+    "category": "Comedy",
+    "source": "AllEvents",
+    "url": "https://allevents.in/hyderabad/the-prem-varma-show/3900031253865956",
+    "date": "2027-01-02",
+    "venue": "The Street Comedy Club: Hyderabad",
+    "price_min": null,
+    "price_max": null,
+    "currency": "INR",
+    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy83NDM5YTk4MC1mOTcyLTExZjEtOTY0Ny0wZmE4N2ExZTU0ODQtcmltZy13MTIwMC1oNjAwLWRjMDgwODA4LWdtaXIuanBnP3Y9MTc5NzQ0MDUzOQ.avif",
+    "extra": {},
+    "group_id": 100,
+    "multi_source": false
+  },
+  {
     "title": "Kyunki Me Jhooth Nahi Bolta Ft. Deepak Sharma",
     "city": "Hyderabad",
     "category": "Comedy",
@@ -1692,7 +1724,7 @@
     "currency": "INR",
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy8zODNhZWQ1MC1lOGZhLTExZjEtYjY1OC1jNTAyNjU4MTRlNGYtcmltZy13MTIwMC1oNjAwLWRjZjhmOGY4LWdtaXIuanBnP3Y9MTc5NTYyOTY4Ng.avif",
     "extra": {},
-    "group_id": 100,
+    "group_id": 101,
     "multi_source": false
   },
   {
@@ -1707,22 +1739,6 @@
     "price_max": null,
     "currency": "INR",
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy9hZDJlMTg3MC1mOGJlLTExZjEtOTY0Ny0wZmE4N2ExZTU0ODQtcmltZy13MTIwMC1oNjAwLWRjMDgwODA4LWdtaXIuanBnP3Y9MTc5NzM2MzMyNQ.avif",
-    "extra": {},
-    "group_id": 101,
-    "multi_source": false
-  },
-  {
-    "title": "The Prem Varma show",
-    "city": "Hyderabad",
-    "category": "Comedy",
-    "source": "AllEvents",
-    "url": "https://allevents.in/hyderabad/the-prem-varma-show/3900031253865956",
-    "date": "2027-01-02",
-    "venue": "The Street Comedy Club: Hyderabad",
-    "price_min": null,
-    "price_max": null,
-    "currency": "INR",
-    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy83NDM5YTk4MC1mOTcyLTExZjEtOTY0Ny0wZmE4N2ExZTU0ODQtcmltZy13MTIwMC1oNjAwLWRjMDgwODA4LWdtaXIuanBnP3Y9MTc5NzQ0MDUzOQ.avif",
     "extra": {},
     "group_id": 102,
     "multi_source": false
@@ -2064,6 +2080,22 @@
     "multi_source": false
   },
   {
+    "title": "NYE 27 HOPCITY BREW Co. 3 Stage Mega Bash",
+    "city": "Hyderabad",
+    "category": "Nightlife",
+    "source": "AllEvents",
+    "url": "https://allevents.in/hyderabad/nye-27-hopcity-brew-co-3-stage-mega-bash/3900031402656349",
+    "date": "2026-12-31",
+    "venue": "Hopcity Brew Co: Hyderabad",
+    "price_min": null,
+    "price_max": null,
+    "currency": "INR",
+    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy9kNGQ3YmI4MC0wM2EyLTExZjItOTEyMi1hMzc0NDM2ZDdjNGQtcmltZy13MTIwMC1oNjAwLWRjMDgwODA4LWdtaXIuanBnP3Y9MTc5ODU2MDgyOQ.avif",
+    "extra": {},
+    "group_id": 124,
+    "multi_source": false
+  },
+  {
     "title": "RAMOJI RETRO REWIND CHAPTER 27",
     "city": "Hyderabad",
     "category": "Nightlife",
@@ -2076,7 +2108,7 @@
     "currency": "INR",
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy8zMDQ4MzIxMC1mOWU5LTExZjEtYjY5ZC1iM2U4ZTE0MzBmMjYtcmltZy13MTIwMC1oNjAwLWRjZjhlOGM4LWdtaXIuanBnP3Y9MTc5NzQ5MTUzNQ.avif",
     "extra": {},
-    "group_id": 124,
+    "group_id": 125,
     "multi_source": false
   },
   {
@@ -2093,22 +2125,6 @@
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy8wM2JlZThjMC1mNTgzLTExZjEtODE3Zi04NzhkMmQzZTY4YTgtcmltZy13MTIwMC1oNjAwLWRjMTgyODM4LWdtaXIuanBnP3Y9MTc5NzAwNzg0Nw.avif",
     "extra": {},
     "group_id": 112,
-    "multi_source": false
-  },
-  {
-    "title": "New Year Party at VAYU Rooftop NYE Celebration",
-    "city": "Hyderabad",
-    "category": "Nightlife",
-    "source": "AllEvents",
-    "url": "https://allevents.in/hyderabad/new-year-party-at-vayu-rooftop-nye-celebration/3900031326909200",
-    "date": "2026-12-31",
-    "venue": "Vayu - Courtyard By Marriott: Hyderabad",
-    "price_min": null,
-    "price_max": null,
-    "currency": "INR",
-    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy85NjkwZWEyMC1mYmU4LTExZjEtYmFhYi05YmUyZGVhNDZlYzItcmltZy13MTIwMC1oNjAwLWRjMDgwODE4LWdtaXIuanBnP3Y9MTc5NzcxMTE4MA.avif",
-    "extra": {},
-    "group_id": 125,
     "multi_source": false
   },
   {
